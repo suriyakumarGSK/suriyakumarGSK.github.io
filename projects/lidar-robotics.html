@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiDAR and Robotics Exploration | Suriya Kumar</title>
+<meta name="description" content="Robotics and sensor integration exploration involving Raspberry Pi, LiDAR and ROS.">
+<link rel="canonical" href="https://suriyakumargsk.github.io/projects/lidar-robotics.html">
+<meta name="theme-color" content="#11161a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Suriya Kumar">
+<meta property="og:title" content="LiDAR and Robotics Exploration | Suriya Kumar">
+<meta property="og:description" content="Robotics and sensor integration exploration involving Raspberry Pi, LiDAR and ROS.">
+<meta property="og:url" content="https://suriyakumargsk.github.io/projects/lidar-robotics.html">
+<meta property="og:image" content="https://suriyakumargsk.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Suriya Kumar, Product Support Engineer, Full-Stack Developer, IoT and Embedded Systems">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="../assets/js/theme.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/main.js" type="module"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Suriya Kumar, home"><img src="../assets/img/favicon.svg" width="30" height="30" alt=""><span>Suriya Kumar</span></a>
+    <nav class="nav nav-main" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="../#home">Home</a></li>
+        <li><a href="../#about">About</a></li>
+        <li><a href="../#experience">Experience</a></li>
+        <li><a href="../#skills">Skills</a></li>
+        <li><a href="../#projects">Projects</a></li>
+        <li><a href="../#education">Education</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme"><svg class="icon sun" aria-hidden="true"><use href="../assets/img/icons.svg#sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="../assets/img/icons.svg#moon"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../resume.pdf" download="Suriya-Kumar-Resume.pdf" aria-label="Download Resume (PDF)"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#download"/></svg><span><span class="resume-long">Download </span>Resume</span></a>
+    <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg class="icon open" aria-hidden="true"><use href="../assets/img/icons.svg#menu"/></svg><svg class="icon close" aria-hidden="true"><use href="../assets/img/icons.svg#close"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap p-hero">
+    <a class="back" href="../#projects"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#back"/></svg>All projects</a>
+    <div><span class="kind">Exploration, not a finished product</span>
+      <h1>LiDAR and Robotics Exploration</h1>
+      <p class="lead">Robotics and sensor integration exploration involving Raspberry Pi, LiDAR and ROS.</p>
+      <ul class="tags" aria-label="Technologies"><li>Raspberry Pi</li><li>LiDAR</li><li>UDP</li><li>ROS 2</li></ul>
+    </div>
+
+    <section class="diagram">
+      <h2>Data path</h2>
+      <p>The path being explored, from raw sensor packets to something visible.</p>
+      <ol class="flow">
+        <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#scan"/></svg><b>LiDAR sensor</b><span>Sends scan data as UDP packets</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#chip"/></svg><b>Raspberry Pi</b><span>Receives and processes sensor data</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#hub"/></svg><b>ROS 2</b><span>Framework for the robot's software</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#screen"/></svg><b>Visualization</b><span>Robot visualization and simulation</span></li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="wrap detail">
+    <section class="split"><h2>The problem</h2><div class="prose"><p>A LiDAR sensor produces a steady stream of raw packets. The question behind this exploration is how that stream becomes something a robot can use to understand and move through a space.</p></div></section>
+    <section class="split"><h2>The approach</h2><div class="prose"><p>The exploration starts at the sensor, receiving LiDAR data over UDP on a Raspberry Pi, and moves up to ROS 2, visualization and simulation.</p><p>Differential drive, where a robot steers by turning two wheels at different speeds, is the movement model being studied.</p></div></section>
+    <section class="split"><h2>Technical implementation</h2>
+      <ul class="facts">
+        <li><b>Hardware</b><span>Raspberry Pi and LiDAR</span></li>
+        <li><b>Sensor link</b><span>LiDAR communication over UDP</span></li>
+        <li><b>Processing</b><span>Sensor data processing</span></li>
+        <li><b>Robotics</b><span>ROS 2 and differential-drive concepts</span></li>
+        <li><b>Visualization</b><span>Robot visualization and simulation</span></li>
+        <li><b>Status</b><span>Exploration and development work, not a completed commercial product</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <nav class="next" aria-label="More projects">
+    <div class="wrap">
+      <div><p>Next project</p><a href="dasklug.html">DasKlug Smart Home Platform</a></div>
+      <a class="btn" href="../#contact">Contact Me</a>
+    </div>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Suriya Kumar</strong></p>
+      <p>Product Support Engineer | Full-Stack Developer | IoT &amp; Embedded Systems</p>
+      <p>&copy; <span data-year>2026</span> Suriya Kumar</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/suriyakumarGSK" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/suriyakumar-gsk/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:suriyakumarganesan.tech@gmail.com">Email</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
